@@ -1,0 +1,11 @@
+# Roblox Studio lock and backup files
+*.rbxl.lock
+*.rbxlx.lock
+
+# Keys and passwords never belong here
+.env
+*.key
+
+# Windows
+Thumbs.db
+desktop.ini
